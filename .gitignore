@@ -1,2 +1,12 @@
 .DS_Store
 *.md.bak
+*.ttf
+*.otf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.zip
+*.tar
+*.gz
